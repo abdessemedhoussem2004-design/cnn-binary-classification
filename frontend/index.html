@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cat vs Dog Classifier</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="app">
+        <section class="card">
+            <div class="hero">
+                <div class="badge">CNN Image Classifier</div>
+                <h1>Cat, Dog, or Unknown?</h1>
+                <p>
+                    Upload an image and let your trained CNN model verify whether it is a cat,
+                    a dog, or neither with confidence scoring.
+                </p>
+            </div>
+
+            <div class="upload-box" id="uploadBox">
+                <input type="file" id="imageInput" accept="image/*" hidden />
+
+                <div class="upload-content" id="uploadContent">
+                    <div class="upload-icon">⬆</div>
+                    <h2>Upload Image</h2>
+                    <p>Click here or drag and drop an image</p>
+                    <span>PNG, JPG, JPEG, WEBP supported</span>
+                </div>
+
+                <img id="previewImage" class="preview hidden" alt="Preview" />
+            </div>
+
+            <button class="verify-btn" id="verifyBtn" disabled>
+                Verify Image
+            </button>
+
+            <div class="loader hidden" id="loader"></div>
+
+            <section class="result hidden" id="resultBox">
+                <div class="result-label" id="resultLabel">Result</div>
+                <h3 id="predictionText">Prediction</h3>
+
+                <div class="confidence">
+                    <div class="confidence-top">
+                        <span>Confidence</span>
+                        <strong id="confidenceText">0%</strong>
+                    </div>
+                    <div class="bar">
+                        <div class="bar-fill" id="confidenceBar"></div>
+                    </div>
+                </div>
+
+                <div class="probabilities">
+                    <div>
+                        <span>Cat</span>
+                        <strong id="catProb">0%</strong>
+                    </div>
+                    <div>
+                        <span>Dog</span>
+                        <strong id="dogProb">0%</strong>
+                    </div>
+                </div>
+            </section>
+
+            <p class="note">
+                Note: “Unknown” is based on a confidence threshold because the model was trained
+                only on Cat and Dog classes.
+            </p>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

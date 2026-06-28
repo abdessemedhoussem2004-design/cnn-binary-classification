@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Dataset folder - usually too large for GitHub
+dataset/
+
+# Trained model files
+*.pth
+*.pt
+*.h5
+*.keras
+*.onnx
+
+# Logs and outputs
+logs/
+runs/
+outputs/
+checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
